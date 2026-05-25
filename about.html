@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About • Dhikr Town</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=VT323&family=Amiri:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --pixel-font: "VT323", monospace;
+        --arabic-font: "Amiri", serif;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: #0b0e14;
+        color: #fff;
+        font-family: var(--pixel-font);
+        image-rendering: pixelated;
+      }
+
+      @keyframes fadeInUp {
+        0% {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes arabicGlow {
+        0% {
+          text-shadow:
+            0 0 3px #fff6c2,
+            0 0 8px #ffd95a;
+          opacity: 0.9;
+        }
+        50% {
+          text-shadow:
+            0 0 6px #fff9dc,
+            0 0 14px #ffe48a,
+            0 0 18px #ffd25c;
+          opacity: 1;
+        }
+        100% {
+          text-shadow:
+            0 0 3px #fff6c2,
+            0 0 8px #ffd95a;
+          opacity: 0.9;
+        }
+      }
+
+      .screen {
+        animation: fadeInUp 0.25s ease-out;
+      }
+
+      .pixel-panel {
+        background: #1c2331;
+        border: 4px solid #3d4b63;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      }
+
+      .pixel-btn {
+        background: #3b82f6;
+        border-bottom: 4px solid #1d4ed8;
+        border-right: 4px solid #1d4ed8;
+        text-transform: uppercase;
+        font-weight: bold;
+        cursor: pointer;
+      }
+
+      .arabic-text {
+        font-family: var(--arabic-font);
+        direction: rtl;
+        animation: arabicGlow 3s ease-in-out infinite;
+      }
+
+      .page-bg {
+        background-image:
+          radial-gradient(circle at top, rgba(34, 211, 238, 0.08), transparent 35%),
+          radial-gradient(circle at bottom, rgba(250, 204, 21, 0.06), transparent 35%);
+      }
+    </style>
+  </head>
+
+  <body class="h-full page-bg">
+    <div class="min-h-full flex items-center justify-center p-4 sm:p-8">
+      <div class="screen w-full max-w-3xl pixel-panel rounded-xl overflow-hidden">
+        <div class="px-5 py-4 sm:px-8 sm:py-5 border-b-[4px] border-[#3d4b63] bg-[rgba(28,35,49,0.95)]">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <div class="text-yellow-400 uppercase tracking-widest text-3xl sm:text-4xl leading-none">
+                About Dhikr Town
+              </div>
+              <div class="text-slate-300 text-sm sm:text-base uppercase mt-1">
+                A small garden of remembrance
+              </div>
+            </div>
+
+            <a
+              href="index.html"
+              class="pixel-btn bg-cyan-600 px-4 py-2 text-sm sm:text-base text-white no-underline"
+            >
+              Back
+            </a>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-8">
+          <div class="text-center mb-6">
+            <div class="arabic-text text-3xl sm:text-5xl text-white leading-tight">
+             مَّثَلُ ٱلَّذِينَ يُنفِقُونَ أَمۡوَٰلَهُمۡ فِي سَبِيلِ ٱللَّهِ كَمَثَلِ حَبَّةٍ أَنۢبَتَتۡ سَبۡعَ سَنَابِلَ فِي كُلِّ سُنۢبُلَةٖ مِّاْئَةُ حَبَّةٖۗ وَٱللَّهُ يُضَٰعِفُ لِمَن يَشَآءُۚ وَٱللَّهُ وَٰسِعٌ عَلِيمٌ
+
+            </div>
+            <div class="text-cyan-300 text-sm sm:text-base mt-2 uppercase tracking-wide">
+         "The example of those who spend their wealth in the cause of Allah is that of a grain that sprouts into seven ears, each bearing one hundred grains. And Allah multiplies ˹the reward even more˺ to whoever He wills. For Allah is All-Bountiful, All-Knowing." Al-Baqarah 2:261
+            </div>
+          </div>
+
+          <div class="space-y-5 text-[1.5rem] sm:text-[1.7rem] leading-tight text-slate-100">
+            <p>
+              <span class="text-yellow-300">Dhikr Town</span> is a non-profit
+              <span class="text-cyan-300">Sadaqah Jariya</span> project created
+              with the humble hope of helping the Muslim Ummah stay rooted in
+              the Remembrance of Allah.
+            </p>
+
+            <p>
+              Through the visualization of the trees we are promised in Jannah,
+              we hope to encourage consistency in our daily devotion and help
+              one another hold fast to the Deen.
+            </p>
+
+            <p>
+              What you plant here in your digital garden is a reminder of what
+              is being built for you in the eternal one,
+              <span class="text-yellow-300">In sha Allah ta'ala.</span>
+            </p>
+
+            <p class="text-cyan-200">
+              Please keep the developers and their families in your Duas.
+            </p>
+          </div>
+
+        
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
